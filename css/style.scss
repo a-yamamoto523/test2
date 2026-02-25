@@ -1,0 +1,33 @@
+// style.scss
+@import "foundation/reset";
+@import "foundation/base";
+@import "layout/header";
+@import "object/project/p-hero";
+// ...続く
+// Component: Button
+.c-button {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: opacity 0.3s;
+
+    &--primary { // Modifier
+        background-color: #333;
+        color: #fff;
+    }
+
+    &:hover {
+        opacity: 0.7;
+    }
+}
+
+// Project: Works Grid
+.p-works {
+    padding: 80px 0;
+
+    &__grid { // Element
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+    }
+}
